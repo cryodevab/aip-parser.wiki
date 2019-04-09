@@ -1,6 +1,4 @@
-# Open Flightmaps Obstacle Translator
-
-## Sweden
+# Sweden
 
 The OFM obstacle translator for Sweden can be downloaded from [here](https://github.com/cryodevab/aip-parser/raw/master/downloads/es_translator.jar).
 
