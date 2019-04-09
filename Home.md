@@ -1,1 +1,1 @@
-Welcome to the aip-parser wiki!
+[Open Flightmaps Obstacle Translator]
