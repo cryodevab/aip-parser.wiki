@@ -8,6 +8,8 @@ Run it like this:
 
 `java -jar csv_translator.jar [ES|LK] <input_file> <output_file>`
 
+It should work in any operating system as long as you have the latest Java JRE. However, it has only been tested in Windows and Linux.
+
 ## Input files
 
 The input file for Sweden can be fetched from the [Swedish AROWeb](https://aro.lfv.se/Editorial/View/IAIP?folderId=21), download the latest _"Flyghinder..."_ CSV file.
