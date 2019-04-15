@@ -1,11 +1,19 @@
-# Sweden
+# Where to get it
 
-The OFM obstacle translator for Sweden can be downloaded from [here](https://github.com/cryodevab/aip-parser/raw/master/downloads/es_translator.jar).
+The OFM obstacle translator for can be downloaded from [here](https://github.com/cryodevab/aip-parser/raw/master/downloads/csv_translator.jar). It currently supports Sweden (ES) and Czechia (LK).
+
+# How to run it
 
 Run it like this:
 
-`java -jar es_translator.jar <input_file> <output_file>`
+`java -jar csv_translator.jar [ES|LK] <input_file> <output_file>`
 
-The input file can be fetched from the [Swedish AROWeb](https://aro.lfv.se/Editorial/View/IAIP?folderId=21), download the latest _"Flyghinder..."_ CSV file.
+## Input files
+
+The input file for Sweden can be fetched from the [Swedish AROWeb](https://aro.lfv.se/Editorial/View/IAIP?folderId=21), download the latest _"Flyghinder..."_ CSV file.
+
+The input file for Czechia requires communication with the Czech authorities in order to acquire it. The sample data which this program was developed on can be found [here](https://raw.githubusercontent.com/cryodevab/aip-parser/master/aip-files/obstacles_20190328_UTF8.csv).
+
+## Output files
 
 The output file follows the OFM [Obstacle CSV](https://github.com/openflightmaps/ofmx/wiki/Obstacle-CSV) specification.
