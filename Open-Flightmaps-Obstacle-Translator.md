@@ -1,6 +1,6 @@
 # Where to get it
 
-The OFM obstacle translator for can be downloaded from [here](https://github.com/cryodevab/aip-parser/raw/master/downloads/csv_translator.jar). It currently supports Sweden (ES) and Czechia (LK).
+The OFM obstacle translator can be downloaded from [here](https://github.com/cryodevab/aip-parser/raw/master/downloads/csv_translator.jar). It currently supports Sweden (ES) and Czechia (LK).
 
 # How to run it
 
